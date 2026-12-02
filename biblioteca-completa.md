@@ -2,7 +2,7 @@
 
 ---
 
-Generado el 10/11/2026 desde https://github.com/mprietob/evidencia-orofacial . Un solo archivo para subir a ChatGPT, Claude, Gemini o NotebookLM.
+Generado el 02/12/2026 desde https://github.com/mprietob/evidencia-orofacial . Un solo archivo para subir a ChatGPT, Claude, Gemini o NotebookLM.
 
 ---
 
@@ -381,6 +381,25 @@ Para poder comparar tratamientos, extraer **solo si consta en el original**: cri
 Antes de extrapolar el resultado de una revisión, preguntar **qué población estudió, cómo definió la anquiloglosia y qué tratamiento se realizó de hecho**. Después recuperar cifras positivas o negativas de los originales. Así se puede entender mejor de dónde procede la incertidumbre y qué nuevas comparaciones serían interesantes.
 
 **Estado de este documento:** correspondencia de definiciones tomada de fichas existentes, no nueva revisión sistemática de ensayos. Ver rutas de evidencia.
+
+---
+
+<!-- archivo: conocimiento/estetica-facial.md -->
+# Rasgos estéticos de la cara: qué estudios hay
+
+Mapa de los estudios fichados sobre rasgos de la cara que se atribuyen a la respiración oral, a la postura de la lengua o al desarrollo del maxilar. Cada línea remite a su ficha. Ninguno de estos estudios diagnostica anquiloglosia: hablan de respiración, de paladar o de la propia percepción estética. La conexión con la lengua es una pregunta abierta, no una conclusión.
+
+| Rasgo | A favor de una relación | En contra o con matices |
+|---|---|---|
+| Nariz torcida (tabique desviado) | HUTZ2024: paladar alto y estrecho asociado moderadamente a más desviación del tabique (adultos con apnea). JONGKHUM2023: desviación asociada a la profundidad del paladar (r = 0,2). WANG2025B: desviación asociada a asimetría transversal del maxilar y la arcada. | AZIZ2015: solo 2 estudios sobre expansión del paladar y tabique; posible efecto en la infancia, ninguno en la adolescencia. |
+| Ojeras | DING2025: las «ojeras alérgicas» forman parte de la cara de rinitis o facies adenoidea. CHEN2009: más oscuras y grandes en niños con rinitis alérgica, y más oscuras cuanto más dura la rinitis. ROCHABARONE2020: la calidad del sueño por sí sola no explica las ojeras. | ROH2009: las ojeras son multifactoriales (pigmento, piel fina, sombra del surco lagrimal). |
+| Papada (posición del hioides y ángulo del cuello) | MOHAMED2022: con CBCT, la posición del hioides varía según el modo respiratorio y la clase esquelética. NAINI2016: qué ángulo cuello-mentón se percibe como poco atractivo. | BIBBY1984 y UCAR2012: sin diferencias en la posición del hioides entre respiradores orales y nasales. |
+| Espacios negros a los lados de la sonrisa (corredores bucales) | MOORE2005 y MARTIN2007: los corredores grandes restan atractivo. HARARI2010: arcadas más estrechas en respiradores orales. | MEYER2014: diferencias de anchura de arcada no siempre se traducen en corredores distintos. |
+| Labio asimétrico o que no cierra | INADA2022: el sellado labial incompetente se agrupa con las enfermedades de la nariz y con problemas para tragar y masticar. AOYAMA2018: la asimetría del labio acompaña a la del maxilar y la mandíbula, y mejora al corregirlas. | KANDASAMY2025: perspectiva crítica sobre intervenir pronto en la respiración oral. |
+| Cara alargada y mentón retraído | HARARI2010, UCAR2012, DING2025 y ZHANG2024: respiración oral asociada a rotación de la mandíbula hacia atrás y mayor altura facial. Para mentón y clase II, ver también el índice de fichas. | KANDASAMY2025. |
+| Ojos inclinados hacia abajo | Sin estudio directo. YOON2017 relaciona la anquiloglosia con un maxilar menos desarrollado, y DING2025 incluye la hipoplasia del tercio medio en la cara de rinitis. | Pendiente de buscar. |
+
+Búsqueda en PubMed del 02/12/2026. Si conoces un estudio que falte, sobre todo uno que contradiga esta tabla, propónlo según CONTRIBUTING.md.
 
 ---
 
@@ -5651,6 +5670,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 
 ---
 
+<!-- archivo: fuentes/articulos/1984-bibby-hioides-respiradores-orales.md -->
+# Estudio: The hyoid bone position in mouth breathers and tongue-thrusters
+
+- **ID:** BIBBY1984
+- **Autores, año y revista:** Bibby RE. Am J Orthod 1984;85(5):431-433.
+- **DOI / PMID / URL:** DOI `10.1016/0002-9416(84)90164-7`; PMID `6586082`; https://pubmed.ncbi.nlm.nih.gov/6586082/
+- **Tipo de estudio:** Estudio transversal comparativo.
+- **Población y tamaño muestral:** 3 grupos de 18 sujetos: respiradores orales, deglución con empuje lingual y controles.
+- **Definición diagnóstica y técnicas:** Telerradiografía lateral antes de ortodoncia; análisis del triángulo hioideo.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Posición del hueso hioides.
+- **Resultados NUMÉRICOS verificados:** Sin diferencias estadísticamente significativas entre los grupos. El autor concluye que el hioides tiene una posición estable e independiente de la respiración oral o el empuje lingual.
+- **Límites metodológicos / confusores (solo los relevantes):** Muestras pequeñas (18 por grupo).
+- **Aportación del estudio:** Evidencia en contra de que la respiración oral baje el hioides.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/0002-9416(84)90164-7).
+
+---
+
 <!-- archivo: fuentes/articulos/1985-kier-smith-hidrostatos.md -->
 # Kier & Smith (1985) — Tongues, tentacles and trunks
 
@@ -6016,6 +6058,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 
 ---
 
+<!-- archivo: fuentes/articulos/2005-moore-corredores-bucales-estetica.md -->
+# Estudio: Buccal corridors and smile esthetics
+
+- **ID:** MOORE2005
+- **Autores, año y revista:** Moore T; Southard KA; Casko JS; Qian F; Southard TE. Am J Orthod Dentofacial Orthop 2005;127(2):208-13; quiz 261.
+- **DOI / PMID / URL:** DOI `10.1016/j.ajodo.2003.11.027`; PMID `15750540`; https://pubmed.ncbi.nlm.nih.gov/15750540/
+- **Tipo de estudio:** Estudio de percepción con fotografías modificadas.
+- **Población y tamaño muestral:** 10 sujetos sonriendo (5 mujeres y 5 hombres) y 30 evaluadores legos adultos.
+- **Definición diagnóstica y técnicas:** Dentición posterior superior modificada digitalmente: corredor bucal del 28 % (estrecha) al 2 % (amplia); 110 parejas comparadas.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Atractivo de la sonrisa.
+- **Resultados NUMÉRICOS verificados:** Una sonrisa más amplia (corredor mínimo) se juzgó más atractiva que una estrecha (corredores grandes). Sin diferencias por sexo del sujeto ni del evaluador.
+- **Límites metodológicos / confusores (solo los relevantes):** Evaluadores solo legos.
+- **Aportación del estudio:** Los autores proponen incluir los corredores bucales grandes en la lista de problemas del diagnóstico ortodóncico.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.ajodo.2003.11.027).
+
+---
+
 <!-- archivo: fuentes/articulos/2005-nice-frenotomia-lactancia.md -->
 # Estudio: Division of ankyloglossia (tongue-tie) for breastfeeding (NICE)
 
@@ -6179,6 +6244,29 @@ Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.sleep.2006.05
 
 ---
 
+<!-- archivo: fuentes/articulos/2007-martin-corredores-bucales-atractivo-sonrisa.md -->
+# Estudio: The impact of buccal corridors on smile attractiveness
+
+- **ID:** MARTIN2007
+- **Autores, año y revista:** Martin AJ; Buschang PH; Boley JC et al. Eur J Orthod 2007;29(5):530-537.
+- **DOI / PMID / URL:** DOI `10.1093/ejo/cjm063`; PMID `17974544`; https://pubmed.ncbi.nlm.nih.gov/17974544/
+- **Tipo de estudio:** Estudio de percepción con fotografías modificadas.
+- **Población y tamaño muestral:** 82 ortodoncistas y 94 personas legas.
+- **Definición diagnóstica y técnicas:** Una sonrisa femenina modificada digitalmente para llenar del 84 % al 100 % de la apertura bucal (18 sonrisas, simétricas y asimétricas).
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Atractivo de la sonrisa.
+- **Resultados NUMÉRICOS verificados:** Ortodoncistas y legos puntuaron como más atractivas las sonrisas con corredores bucales pequeños que las de corredores grandes (P < 0,05). La edad y el sexo del evaluador no influyeron.
+- **Límites metodológicos / confusores (solo los relevantes):** Una sola cara.
+- **Aportación del estudio:** Los espacios negros grandes a los lados de la sonrisa restan atractivo.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1093/ejo/cjm063).
+
+---
+
 <!-- archivo: fuentes/articulos/2008-sanscapdevila-enuresis-ronquido-peptido-natriuretico.md -->
 # Estudio: Increased morning brain natriuretic peptide levels in children with nocturnal enuresis and sleep-disordered breathing: a community-based study
 
@@ -6199,6 +6287,29 @@ Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.sleep.2006.05
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.1542/peds.2007-2049).
+
+---
+
+<!-- archivo: fuentes/articulos/2009-chen-ojeras-alergicas-rinitis-ninos.md -->
+# Estudio: Quantitative assessment of allergic shiners in children with allergic rhinitis
+
+- **ID:** CHEN2009
+- **Autores, año y revista:** Chen CH; Lin YT; Wen CY et al. J Allergy Clin Immunol 2009;123(3):665-71, 671.e1-6.
+- **DOI / PMID / URL:** DOI `10.1016/j.jaci.2008.12.1108`; PMID `19281911`; https://pubmed.ncbi.nlm.nih.gov/19281911/
+- **Tipo de estudio:** Estudio de evaluación con cohorte prospectiva y controles.
+- **Población y tamaño muestral:** 126 niños con rinitis alérgica y 123 controles sanos; el 82 % (103) de los niños con rinitis completó al menos 4 evaluaciones.
+- **Definición diagnóstica y técnicas:** Método informático nuevo para medir las ojeras alérgicas en fotografías digitales estandarizadas; cuestionario de calidad de vida pediátrico y diarios de síntomas.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Oscuridad y tamaño de las ojeras; síntomas nasales y oculares.
+- **Resultados NUMÉRICOS verificados:** Las ojeras fueron más oscuras (P < 0,001) y más grandes (P < 0,001) en los niños con rinitis alérgica. La oscuridad se correlacionó con la duración de la rinitis (P = 0,02), los problemas prácticos (P = 0,004) y los síntomas oculares (P = 0,002); el tamaño no.
+- **Límites metodológicos / confusores (solo los relevantes):** Ojeras de origen alérgico; no mide respiración oral ni lengua.
+- **Aportación del estudio:** Primera medida objetiva de las ojeras alérgicas: se oscurecen con la cronicidad de la congestión nasal.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.jaci.2008.12.1108).
 
 ---
 
@@ -6293,6 +6404,52 @@ Figuras no revisadas. [Ver el artículo](https://doi.org/10.5681/joddd.2009.019)
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.2319/010908-12.1).
+
+---
+
+<!-- archivo: fuentes/articulos/2009-roh-ojeras-causas-revision.md -->
+# Estudio: Infraorbital dark circles: definition, causes, and treatment options
+
+- **ID:** ROH2009
+- **Autores, año y revista:** Roh MR; Chung KY. Dermatol Surg 2009;35(8):1163-1171.
+- **DOI / PMID / URL:** DOI `10.1111/j.1524-4725.2009.01213.x`; PMID `19469797`; https://pubmed.ncbi.nlm.nih.gov/19469797/
+- **Tipo de estudio:** Revisión narrativa.
+- **Población y tamaño muestral:** No aplica.
+- **Definición diagnóstica y técnicas:** Revisión de la literatura y experiencia clínica de los autores.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Causas y tratamientos de las ojeras infraorbitarias.
+- **Resultados NUMÉRICOS verificados:** Causas posibles: exceso de pigmentación, piel del párpado inferior fina y translúcida sobre el músculo orbicular, y sombra por laxitud cutánea y surco lagrimal. En la mayoría de los pacientes concurren varios factores.
+- **Límites metodológicos / confusores (solo los relevantes):** Revisión sin metodología sistemática.
+- **Aportación del estudio:** Recuerda que las ojeras son multifactoriales: el componente vascular es solo una de sus causas.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1111/j.1524-4725.2009.01213.x).
+
+---
+
+<!-- archivo: fuentes/articulos/2010-harari-respiracion-oral-desarrollo-craneofacial.md -->
+# Estudio: The effect of mouth breathing versus nasal breathing on dentofacial and craniofacial development in orthodontic patients
+
+- **ID:** HARARI2010
+- **Autores, año y revista:** Harari D; Redlich M; Miri S; Hamud T; Gross M. Laryngoscope 2010;120(10):2089-2093.
+- **DOI / PMID / URL:** DOI `10.1002/lary.20991`; PMID `20824738`; https://pubmed.ncbi.nlm.nih.gov/20824738/
+- **Tipo de estudio:** Estudio retrospectivo comparativo.
+- **Población y tamaño muestral:** 116 niños en tratamiento de ortodoncia: 55 con síntomas y signos de obstrucción nasal y 61 respiradores nasales.
+- **Definición diagnóstica y técnicas:** Variables clínicas y cefalométricas.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Morfología dentofacial y craneofacial.
+- **Resultados NUMÉRICOS verificados:** Los respiradores orales mostraron rotación posterior e inferior de la mandíbula, mayor resalte, mayor ángulo del plano mandibular, plano palatino más alto y arcadas más estrechas. Mordida cruzada posterior en el 49 % frente al 26 % (P = 0,006). Sellado anterior labio-lengua anómalo en el 56 % frente al 30 % (P = 0,05).
+- **Límites metodológicos / confusores (solo los relevantes):** Retrospectivo y en pacientes de ortodoncia.
+- **Aportación del estudio:** La respiración oral en la infancia se asocia a cara más larga, mandíbula rotada hacia atrás y arcadas estrechas.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1002/lary.20991).
 
 ---
 
@@ -6672,6 +6829,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 
 ---
 
+<!-- archivo: fuentes/articulos/2012-ucar-respiracion-oral-hioides-postura.md -->
+# Estudio: Comparison of craniofacial morphology, head posture and hyoid bone position with different breathing patterns
+
+- **ID:** UCAR2012
+- **Autores, año y revista:** Ucar FI; Ekizer A; Uysal T. Saudi Dent J 2012;24(3-4):135-141.
+- **DOI / PMID / URL:** DOI `10.1016/j.sdentj.2012.08.001`; PMID `23960542`; https://pmc.ncbi.nlm.nih.gov/articles/PMC3729287/
+- **Tipo de estudio:** Estudio transversal comparativo.
+- **Población y tamaño muestral:** 34 respiradores orales (12,8 ± 1,5 años) y 32 respiradores nasales (13,5 ± 1,3 años), todos clase I esquelética.
+- **Definición diagnóstica y técnicas:** 27 medidas cefalométricas craneofaciales, 8 de postura de la cabeza y 4 de posición del hioides.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Morfología craneofacial, postura cefálica y posición del hioides.
+- **Resultados NUMÉRICOS verificados:** En respiradores orales fueron menores SNA (p < 0,01), ANB (p < 0,01), convexidad (p < 0,05) y sobremordida (p < 0,05), y mayores SN-MP (p < 0,01), PP-GoGn (p < 0,01) y altura facial anterior (p < 0,05). Sin diferencias en la posición del hioides.
+- **Límites metodológicos / confusores (solo los relevantes):** Muestra pequeña.
+- **Aportación del estudio:** Respirar por la boca se asocia a maxilar más retrasado y cara más larga, pero no a un hioides más bajo.
+- **Licencia y derechos:** Licencia CC BY-NC-ND según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.sdentj.2012.08.001).
+
+---
+
 <!-- archivo: fuentes/articulos/2013-carotenuto-posturas-sueno-apnea-hipotesis.md -->
 # Estudio: Positional abnormalities during sleep in children affected by obstructive sleep apnea syndrome: the putative role of kinetic muscular chains
 
@@ -6891,6 +7071,29 @@ Las leyendas de las figuras no se han podido extraer del texto completo: `PENDIE
 
 ---
 
+<!-- archivo: fuentes/articulos/2014-meyer-anchura-arcada-corredores-bucales.md -->
+# Estudio: Maxillary arch width and buccal corridor changes with orthodontic treatment. Part 1: differences between premolar extraction and nonextraction treatment outcomes
+
+- **ID:** MEYER2014
+- **Autores, año y revista:** Meyer AH; Woods MG; Manton DJ. Am J Orthod Dentofacial Orthop 2014;145(2):207-216.
+- **DOI / PMID / URL:** DOI `10.1016/j.ajodo.2013.10.017`; PMID `24485736`; https://pubmed.ncbi.nlm.nih.gov/24485736/
+- **Tipo de estudio:** Estudio retrospectivo comparativo.
+- **Población y tamaño muestral:** 30 pacientes tratados con extracciones de premolares y 27 sin extracciones.
+- **Definición diagnóstica y técnicas:** Modelos, fotografías frontales de sonrisa y telerradiografías antes y después del tratamiento.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Anchuras de arcada, inclinaciones dentarias y anchura y área de los corredores bucales.
+- **Resultados NUMÉRICOS verificados:** Las anchuras intermolares y a nivel de las rugas fueron mayores en el grupo sin extracciones, antes y después. No hubo diferencias en la anchura ni en el área de los corredores bucales entre grupos.
+- **Límites metodológicos / confusores (solo los relevantes):** Compara extracción frente a no extracción; no estudia maxilares estrechos de origen respiratorio.
+- **Aportación del estudio:** Matiza la relación: diferencias de anchura de arcada no siempre se ven como corredores bucales distintos.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.ajodo.2013.10.017).
+
+---
+
 <!-- archivo: fuentes/articulos/2014-sedky-tdah-trs.md -->
 # Estudio: Attention deficit hyperactivity disorder and sleep disordered breathing in pediatric populations: a meta-analysis
 
@@ -6936,6 +7139,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.4041/kjod.2014.44.4.203).
+
+---
+
+<!-- archivo: fuentes/articulos/2015-aziz-expansion-maxilar-tabique-revision.md -->
+# Estudio: Effect of non-surgical maxillary expansion on the nasal septum deviation: a systematic review
+
+- **ID:** AZIZ2015
+- **Autores, año y revista:** Aziz T; Ansari K; Lagravere MO; Major MP; Flores-Mir C. Prog Orthod 2015;16:15.
+- **DOI / PMID / URL:** DOI `10.1186/s40510-015-0084-y`; PMID `26061988`; https://pmc.ncbi.nlm.nih.gov/articles/PMC4456578/
+- **Tipo de estudio:** Revisión sistemática.
+- **Población y tamaño muestral:** 2 estudios incluidos tras buscar hasta abril de 2015.
+- **Definición diagnóstica y técnicas:** Búsqueda en MEDLINE, EMBASE, Web of Science y bases Cochrane; calidad con la escala MINORS.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Cambio en la desviación del tabique nasal tras la expansión rápida del maxilar (RME).
+- **Resultados NUMÉRICOS verificados:** Un estudio describió un enderezamiento significativo del tabique en los tercios medio e inferior de la cavidad nasal con RME en niños de 5 a 9 años. El otro no encontró cambio de posición del tabique en adolescentes. Ambos con limitaciones metodológicas importantes (riesgo de sesgo moderado).
+- **Límites metodológicos / confusores (solo los relevantes):** Solo 2 estudios; los autores consideran cuestionable la relevancia clínica de los cambios.
+- **Aportación del estudio:** Indica un posible efecto de la expansión del paladar sobre el tabique en la infancia, no en la adolescencia.
+- **Licencia y derechos:** Licencia CC BY según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1186/s40510-015-0084-y).
 
 ---
 
@@ -7507,6 +7733,29 @@ Figuras no revisadas. [Ver el artículo](https://doi.org/10.1055/s-0035-1568135)
 
 ---
 
+<!-- archivo: fuentes/articulos/2016-naini-angulo-submentocervical-atractivo.md -->
+# Estudio: Submental-Cervical Angle: Perceived Attractiveness and Threshold Values of Desire for Surgery
+
+- **ID:** NAINI2016
+- **Autores, año y revista:** Naini FB; Cobourne MT; McDonald F; Wertheim D. J Maxillofac Oral Surg 2016;15(4):469-477.
+- **DOI / PMID / URL:** DOI `10.1007/s12663-015-0872-4`; PMID `27833339`; https://pmc.ncbi.nlm.nih.gov/articles/PMC5083688/
+- **Tipo de estudio:** Estudio de percepción con imágenes modificadas.
+- **Población y tamaño muestral:** 75 pacientes antes de cirugía ortognática, 75 personas legas y 35 clínicos.
+- **Definición diagnóstica y técnicas:** Silueta de perfil idealizada con el ángulo submentocervical modificado de 90° a 130°; escala Likert de 7 puntos.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Atractivo percibido y umbral de deseo de cirugía.
+- **Resultados NUMÉRICOS verificados:** Un ángulo de 90°-105° se consideró aceptable; hasta 120°, algo poco atractivo para legos y clínicos y muy poco atractivo para pacientes; a 125°-130°, muy poco atractivo para todos. Umbral de deseo de cirugía: 110° para pacientes, 115° para legos y 125° para clínicos.
+- **Límites metodológicos / confusores (solo los relevantes):** Siluetas, no caras reales; no estudia la causa del ángulo.
+- **Aportación del estudio:** Define qué ángulo cuello-mentón se percibe como «papada» y cuánto pesa en la estética.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1007/s12663-015-0872-4).
+
+---
+
 <!-- archivo: fuentes/articulos/2016-park-enuresis-adenoamigdalectomia-prospectivo.md -->
 # Estudio: Impact of adenotonsillectomy on nocturnal enuresis in children with sleep-disordered breathing: A prospective study
 
@@ -8024,6 +8273,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.4414/smw.2017.14400).
+
+---
+
+<!-- archivo: fuentes/articulos/2018-aoyama-asimetria-labio-cirugia-bimaxilar.md -->
+# Estudio: Lip Morphology in Patients With Facial Asymmetry Can Be Corrected by 2-Jaw Surgery
+
+- **ID:** AOYAMA2018
+- **Autores, año y revista:** Aoyama I; Oikawa T; Nakaoka K et al. J Oral Maxillofac Surg 2018;76(11):2404-2410.
+- **DOI / PMID / URL:** DOI `10.1016/j.joms.2018.04.017`; PMID `29787702`; https://pubmed.ncbi.nlm.nih.gov/29787702/
+- **Tipo de estudio:** Cohorte retrospectiva.
+- **Población y tamaño muestral:** 14 pacientes con asimetría facial (4 hombres y 10 mujeres; edad media 29 años).
+- **Definición diagnóstica y técnicas:** Telerradiografía posteroanterior antes y después de cirugía bimaxilar; desviación del mentón > 5 mm y cant maxilar > 3°.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Distancias, ángulos y área de los labios.
+- **Resultados NUMÉRICOS verificados:** Tras la cirugía, las medidas de distancia y ángulo de los labios cambiaron de forma relevante y el cociente de área entre el lado desviado y el contrario se acercó a 1,0. El cambio en la desviación del mentón se correlacionó con el cambio en la altura de la comisura.
+- **Límites metodológicos / confusores (solo los relevantes):** Muestra muy pequeña.
+- **Aportación del estudio:** Un labio asimétrico puede reflejar un maxilar y una mandíbula asimétricos, y corregirse al corregir el hueso.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.joms.2018.04.017).
 
 ---
 
@@ -8904,6 +9176,29 @@ Las figuras 1, 2 y 11 a 13 son fotos de piezas de cadáver: solo enlace.
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.2319/031819-219.1).
+
+---
+
+<!-- archivo: fuentes/articulos/2020-rocha-barone-ojeras-calidad-sueno.md -->
+# Estudio: The influence of sleep quality on the development of periocular hyperchromia: a case-control study
+
+- **ID:** ROCHABARONE2020
+- **Autores, año y revista:** Rocha Barone C; Catucci Boza J; Challub Pires G et al. J Cosmet Dermatol 2020;19(7):1760-1767.
+- **DOI / PMID / URL:** DOI `10.1111/jocd.13195`; PMID `31663247`; https://pubmed.ncbi.nlm.nih.gov/31663247/
+- **Tipo de estudio:** Estudio de casos y controles.
+- **Población y tamaño muestral:** 303 pacientes: 149 con ojeras y 154 sin ellas; edad media 35,8 ± 11,4 y 37,5 ± 14,9 años.
+- **Definición diagnóstica y técnicas:** Índice de calidad del sueño de Pittsburgh (PSQI) y DLQI.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Calidad del sueño y calidad de vida.
+- **Resultados NUMÉRICOS verificados:** PSQI medio 5,93 ± 2,52 en casos y 6,14 ± 3,58 en controles (P = 0,633). DLQI 4,86 ± 4,89 frente a 2,25 ± 3,73 (P < 0,0001). Conclusión de los autores: el sueño por sí solo no parece influir en la aparición de las ojeras.
+- **Límites metodológicos / confusores (solo los relevantes):** Mide calidad subjetiva del sueño, no apnea ni respiración oral.
+- **Aportación del estudio:** Las ojeras no se explican solo por dormir poco: encaja con «ojeras aunque hayas dormido toda la noche».
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1111/jocd.13195).
 
 ---
 
@@ -9900,6 +10195,29 @@ Figuras no revisadas. [Ver el documento](https://iapdworld.org/management-of-ank
 
 ---
 
+<!-- archivo: fuentes/articulos/2022-inada-sellado-labial-respiracion-oral-preescolares.md -->
+# Estudio: Factors related to mouth breathing syndrome in preschool children and the effects of incompetent lip seal: An exploratory study
+
+- **ID:** INADA2022
+- **Autores, año y revista:** Inada E; Saitoh I; Kaihara Y et al. Clin Exp Dent Res 2022;8(6):1555-1560.
+- **DOI / PMID / URL:** DOI `10.1002/cre2.661`; PMID `36106473`; https://pmc.ncbi.nlm.nih.gov/articles/PMC9760156/
+- **Tipo de estudio:** Estudio exploratorio transversal (cuestionario).
+- **Población y tamaño muestral:** 285 niños de 3 a 5 años.
+- **Definición diagnóstica y técnicas:** Cuestionario de 44 preguntas a los padres; análisis factorial exploratorio.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Factores del síndrome de respiración oral.
+- **Resultados NUMÉRICOS verificados:** Cuatro factores: enfermedades de la nariz, incompetencia del sellado labial, problemas para tragar y masticar, y hábitos de comida y bebida. El sellado labial incompetente se correlacionó sobre todo con las enfermedades de la nariz, y ambos con los problemas para tragar y masticar.
+- **Límites metodológicos / confusores (solo los relevantes):** Basado en cuestionario a los padres.
+- **Aportación del estudio:** El labio que no cierra aparece ligado a la nariz y a la función oral desde la edad preescolar.
+- **Licencia y derechos:** Licencia CC BY según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1002/cre2.661).
+
+---
+
 <!-- archivo: fuentes/articulos/2022-lin-respiracion-bucal-desarrollo-dentofacial.md -->
 # Estudio: The impact of mouth breathing on dentofacial development: A concise review
 
@@ -9965,6 +10283,29 @@ Licencia CC BY-NC-ND (no se copian figuras). Figura 1: posición de los labios e
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.smrv.2022.101629).
+
+---
+
+<!-- archivo: fuentes/articulos/2022-mohamed-hioides-3d-respiradores-orales.md -->
+# Estudio: Three-dimensional evaluation of hyoid bone position in nasal and mouth breathing subjects with skeletal Class I, and Class II
+
+- **ID:** MOHAMED2022
+- **Autores, año y revista:** Mohamed AS; Habumugisha J; Cheng B et al. BMC Oral Health 2022;22(1):228.
+- **DOI / PMID / URL:** DOI `10.1186/s12903-022-02257-4`; PMID `35681197`; https://pmc.ncbi.nlm.nih.gov/articles/PMC9185978/
+- **Tipo de estudio:** Estudio transversal retrospectivo con CBCT.
+- **Población y tamaño muestral:** 126 niños normodivergentes (61 niños y 65 niñas) de 7-9 y 10-12 años, clase I y clase II, respiradores orales y nasales.
+- **Definición diagnóstica y técnicas:** Posición del hioides en 3D con CBCT; regresión logística.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Posición vertical y anteroposterior del hioides.
+- **Resultados NUMÉRICOS verificados:** El modo respiratorio y la clase esquelética afectaron a la posición vertical del hioides a los 7-9 años y a la anteroposterior a los 10-12. C3-Me (OR 2,27) y H-EB (OR 1,16) se asociaron con mayor probabilidad de ser respirador oral.
+- **Límites metodológicos / confusores (solo los relevantes):** Retrospectivo; solo normodivergentes.
+- **Aportación del estudio:** A diferencia de Bibby 1984, con CBCT sí encuentra diferencias en la posición del hioides según cómo se respira.
+- **Licencia y derechos:** Licencia CC BY según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1186/s12903-022-02257-4).
 
 ---
 
@@ -10353,6 +10694,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 Licencia del artículo: Derechos del editor. No se copian imágenes.
 
 Figuras no extraídas: la versión de PMC no se puede leer por la API. [Ver el artículo en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10105630/). Descripción: `PENDIENTE DE VERIFICAR`.
+
+---
+
+<!-- archivo: fuentes/articulos/2023-jongkhum-tabique-desviado-maxilar-transversal.md -->
+# Estudio: Association between nasal septum deviation and transverse maxillary development: A retrospective cross-sectional study
+
+- **ID:** JONGKHUM2023
+- **Autores, año y revista:** Jongkhum N; Arayasantiparb R; Boonpratham S et al. Am J Orthod Dentofacial Orthop 2023;164(4):575-583.
+- **DOI / PMID / URL:** DOI `10.1016/j.ajodo.2023.03.017`; PMID `37212766`; https://pubmed.ncbi.nlm.nih.gov/37212766/
+- **Tipo de estudio:** Estudio transversal retrospectivo.
+- **Población y tamaño muestral:** 141 CBCT de cráneo completo antes de ortodoncia; edad media 27,4 ± 9,0 años.
+- **Definición diagnóstica y técnicas:** Desviación del tabique medida como anchura y ángulo de desviación; 6 puntos maxilares, 2 nasales y 3 dentoalveolares. Correlación de Pearson y comparación entre 3 grupos de gravedad.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Parámetros transversales del maxilar y profundidad de la bóveda palatina.
+- **Resultados NUMÉRICOS verificados:** La anchura de la desviación se correlacionó con la profundidad de la bóveda palatina (r = 0,2; P < 0,013), y la profundidad del paladar difirió entre los 3 grupos de gravedad (P < 0,05). El ángulo de desviación no se correlacionó con ningún parámetro transversal. No hubo diferencias entre el lado más y el menos desviado.
+- **Límites metodológicos / confusores (solo los relevantes):** Correlación débil (r = 0,2) y diseño transversal en adultos: no permite decir qué fue primero, el tabique o el paladar.
+- **Aportación del estudio:** Relaciona la desviación del tabique con la forma de la bóveda palatina en adultos medidos con CBCT.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.ajodo.2023.03.017).
 
 ---
 
@@ -10842,6 +11206,29 @@ Licencia: derechos del editor (no se copian imágenes). Leyendas leídas en el t
 Licencia: derechos del editor (no se copian imágenes). Leyendas leídas en el texto completo; puede haber más figuras que las listadas.
 
 - **Figura 1.** Correlaciones de Spearman entre movilidad y fuerza. [Ver en el artículo](https://doi.org/10.1007/s40368-024-00938-y), figura 1.
+
+---
+
+<!-- archivo: fuentes/articulos/2024-hutz-paladar-estrecho-tabique-apnea.md -->
+# Estudio: The Association Between Transverse Maxillary Deficiency and Septal Deviation in Adults with Obstructive Sleep Apnea
+
+- **ID:** HUTZ2024
+- **Autores, año y revista:** Hutz MJ; Thuler E; Cheong C et al. Laryngoscope 2024;134(5):2464-2470.
+- **DOI / PMID / URL:** DOI `10.1002/lary.31122`; PMID `37905744`; https://pmc.ncbi.nlm.nih.gov/articles/PMC11006575/
+- **Tipo de estudio:** Cohorte prospectiva (análisis transversal de TC).
+- **Población y tamaño muestral:** 93 adultos candidatos a cirugía del sueño; edad media 54,7 ± 12,7 años; IMC 30,1 ± 4,5; 74,2 % hombres; IAH 30,0 ± 18,7 eventos/h.
+- **Definición diagnóstica y técnicas:** TC estandarizada. Cociente altura/anchura del paladar a nivel del primer premolar y del primer molar frente al grado de desviación septal; regresión lineal ajustada y sin ajustar con corrección por comparaciones múltiples.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Grado de desviación del tabique; puntuación NOSE de obstrucción nasal.
+- **Resultados NUMÉRICOS verificados:** Correlación moderada entre la altura palatina interpremolar (relativa y absoluta) y el grado de desviación del tabique en la región intermolar. Sin correlación entre las dimensiones del paladar y la puntuación NOSE.
+- **Límites metodológicos / confusores (solo los relevantes):** Muestra de adultos con apnea, mayoritariamente hombres con obesidad; los propios autores lo clasifican como nivel de evidencia 4.
+- **Aportación del estudio:** Paladar alto y estrecho asociado a más desviación del tabique: apoya que el desarrollo craneofacial influye en la vía aérea nasal.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1002/lary.31122).
 
 ---
 
@@ -11555,6 +11942,29 @@ Figuras no revisadas. [Ver el documento](https://pmc.ncbi.nlm.nih.gov/articles/P
 
 ---
 
+<!-- archivo: fuentes/articulos/2025-ding-cara-de-rinitis-facies-adenoidea-revision.md -->
+# Estudio: Clinical features, pathophysiological mechanisms, and multidisciplinary management strategies for rhinitis-induced adenoid facies in children and adolescents: a review
+
+- **ID:** DING2025
+- **Autores, año y revista:** Ding Y; Xu Y; Han S et al. Front Allergy 2025;6:1650119.
+- **DOI / PMID / URL:** DOI `10.3389/falgy.2025.1650119`; PMID `40964070`; https://pmc.ncbi.nlm.nih.gov/articles/PMC12436496/
+- **Tipo de estudio:** Revisión narrativa.
+- **Población y tamaño muestral:** No aplica.
+- **Definición diagnóstica y técnicas:** Revisión de la literatura sobre la «cara de rinitis» o facies adenoidea en niños y adolescentes.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Rasgos faciales, esqueléticos y cutáneos; mecanismos y manejo.
+- **Resultados NUMÉRICOS verificados:** Describe la «cara de rinitis» como: boca abierta en reposo, hipoplasia del tercio medio, aumento de la altura facial anterior inferior («cara larga»), maxilar estrecho, paladar alto, retrognatia o rotación posteroinferior de la mandíbula, incisivos superiores proinclinados, incompetencia labial, arcadas estrechas y mordida abierta. Incluye cambios cutáneos periorbitarios: «ojeras alérgicas» (por estasis venosa o pigmentación), líneas de Dennie-Morgan y, en algunos, tricomegalia; y el pliegue nasal transversal del «saludo alérgico». Sitúa la respiración oral por obstrucción nasal crónica como factor iniciador, que altera las fuerzas musculares orofaciales y la postura de la lengua.
+- **Límites metodológicos / confusores (solo los relevantes):** Revisión narrativa sin búsqueda sistemática descrita en el resumen.
+- **Aportación del estudio:** Reúne en una sola descripción varios rasgos estéticos (cara larga, ojeras, mentón retraído, labios incompetentes) y los liga a la respiración oral y a la postura lingual.
+- **Licencia y derechos:** Licencia CC BY según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.3389/falgy.2025.1650119).
+
+---
+
 <!-- archivo: fuentes/articulos/2025-dinh-ensayo-frenotomia-lactancia.md -->
 # Estudio: Does Lingual Frenotomy Improve Breastfeeding in Newborns With Ankyloglossia? A Randomized Controlled Trial
 
@@ -11793,6 +12203,29 @@ Licencia del artículo: CC BY 4.0. Figuras en PubMed Central (PMC11788089).
 - **Figura 7.** Controles postoperatorios. [Ver en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11788089/figure/FIG7/).
 
 Fotos de pacientes y clasificaciones reproducidas de terceros: solo enlace.
+
+---
+
+<!-- archivo: fuentes/articulos/2025-kandasamy-respiracion-oral-ortodoncia-perspectiva.md -->
+# Estudio: Mouth breathing and orthodontic intervention: Does the evidence support keeping our mouths shut?
+
+- **ID:** KANDASAMY2025
+- **Autores, año y revista:** Kandasamy S. Am J Orthod Dentofacial Orthop 2025;167(6):629-634.
+- **DOI / PMID / URL:** DOI `10.1016/j.ajodo.2025.02.005`; PMID `40057896`; https://pubmed.ncbi.nlm.nih.gov/40057896/
+- **Tipo de estudio:** Artículo de opinión basado en la literatura.
+- **Población y tamaño muestral:** No aplica.
+- **Definición diagnóstica y técnicas:** Revisión histórica y actual de la literatura con perspectiva clínica y ética.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Papel del ortodoncista en la respiración oral.
+- **Resultados NUMÉRICOS verificados:** Enumera los rasgos que se atribuyen a la respiración oral en la infancia (retrognatia mandibular, paladar alto y estrecho, bases alares estrechas, incompetencia labial, mayor altura facial vertical y ángulo del plano mandibular) y sitúa en perspectiva el debate sobre la intervención ortodóncica temprana.
+- **Límites metodológicos / confusores (solo los relevantes):** Opinión de un autor; el resumen no da cifras.
+- **Aportación del estudio:** Voz crítica: útil para contrastar la idea de intervenir pronto en la respiración oral.
+- **Licencia y derechos:** Licencia CC BY según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.ajodo.2025.02.005).
 
 ---
 
@@ -12075,6 +12508,29 @@ Figuras no revisadas.
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.1007/s00405-025-09221-2).
+
+---
+
+<!-- archivo: fuentes/articulos/2025-wang-tabique-desviado-asimetria-craneofacial.md -->
+# Estudio: The morphological association between nasal septal deviation and craniofacial asymmetry
+
+- **ID:** WANG2025B
+- **Autores, año y revista:** Wang XM; Wang WN; Zhang Y et al. BMC Oral Health 2025;25(1):1705.
+- **DOI / PMID / URL:** DOI `10.1186/s12903-025-07101-z`; PMID `41174645`; https://pmc.ncbi.nlm.nih.gov/articles/PMC12577212/
+- **Tipo de estudio:** Estudio transversal con CBCT.
+- **Población y tamaño muestral:** 114 pacientes con CBCT.
+- **Definición diagnóstica y técnicas:** Ángulo de desviación septal (SDA), anchura de la desviación (DSW) y ángulo de la curva (DSCA) frente a medidas transversales del maxilar, la zona dentoalveolar y la base del cráneo.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Asimetría transversal del maxilar, del hueso alveolar, de la arcada dental y de la base del cráneo.
+- **Resultados NUMÉRICOS verificados:** Las tres medidas de desviación del tabique se asociaron significativamente con la asimetría transversal del maxilar, de la zona dentoalveolar y de la base del cráneo. SDA y DSW fueron más sensibles; DSCA, más específico para detectar asimetría.
+- **Límites metodológicos / confusores (solo los relevantes):** Transversal: describe asociación, no dirección causal.
+- **Aportación del estudio:** La desviación del tabique va de la mano de asimetrías del maxilar y de la arcada dental.
+- **Licencia y derechos:** Licencia CC BY-NC-ND según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1186/s12903-025-07101-z).
 
 ---
 

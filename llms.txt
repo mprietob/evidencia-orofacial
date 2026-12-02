@@ -11,6 +11,7 @@
 - docs/INSTRUCCIONES-IA.md: reglas para pegar en una IA de chat que no lee AGENTS.md
 
 ## Navegación
+- conocimiento/estetica-facial.md: rasgos estéticos de la cara (tabique, ojeras, papada, corredores bucales, labio, cara larga, ojos) con los estudios a favor y en contra; búsqueda del 02/12/2026
 - conocimiento/rutas-de-evidencia.md: rutas investigables por eslabones con fuentes; no son tesis personales de la compiladora
 - conocimiento/definiciones-intervencion-frenillo.md: comparación de criterios diagnósticos y técnicas de frenotomía/frenuloplastia en fichas existentes
 - conocimiento/mapa-craneo-orofacial-via-aerea-sueno-postura.md: 9 fuentes nuevas sobre rinitis, respiración bucal, adenoides, morfología, terapia miofuncional, otitis y sueño; incluye evidencia negativa
