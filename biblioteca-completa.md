@@ -393,7 +393,7 @@ Mapa de los estudios fichados sobre rasgos de la cara que se atribuyen a la resp
 |---|---|---|
 | Nariz torcida (tabique desviado) | HUTZ2024: paladar alto y estrecho asociado moderadamente a más desviación del tabique (adultos con apnea). JONGKHUM2023: desviación asociada a la profundidad del paladar (r = 0,2). WANG2025B: desviación asociada a asimetría transversal del maxilar y la arcada. | AZIZ2015: solo 2 estudios sobre expansión del paladar y tabique; posible efecto en la infancia, ninguno en la adolescencia. |
 | Ojeras | DING2025: las «ojeras alérgicas» forman parte de la cara de rinitis o facies adenoidea. CHEN2009: más oscuras y grandes en niños con rinitis alérgica, y más oscuras cuanto más dura la rinitis. ROCHABARONE2020: la calidad del sueño por sí sola no explica las ojeras. | ROH2009: las ojeras son multifactoriales (pigmento, piel fina, sombra del surco lagrimal). |
-| Papada (posición del hioides y ángulo del cuello) | MOHAMED2022: con CBCT, la posición del hioides varía según el modo respiratorio y la clase esquelética. NAINI2016: qué ángulo cuello-mentón se percibe como poco atractivo. | BIBBY1984 y UCAR2012: sin diferencias en la posición del hioides entre respiradores orales y nasales. |
+| Papada (falta de proyección del mentón, cuello y tejidos blandos) | SOLOW1984: vía aérea obstruida, cabeza extendida sobre el cuello y mandíbula pequeña y retrasada aparecen juntas, como predice la hipótesis de estiramiento de tejidos blandos (SOLOW1977). DIPALMA2025: la mandíbula retrasada (clase II) se asocia a cabeza adelantada. OKURO2011: respiración y cabeza adelantada en niños. CHAMBIROCHA2018 y MOHAMED2022: hioides más bajo o distinto en respiradores orales. ATEF2025: ensayo en jóvenes con papada y mentón óseo deficiente tratados adelantando el mentón. GONZALEZ2022 y HAYES1994: adelantar la mandíbula mejora el ángulo entre la cara y el cuello. ABDULSHAKOOR2021: falta de definición del cuello en jóvenes atribuida a la posición del suelo de la boca. NAINI2016: qué ángulo cuello-mentón se percibe como poco atractivo. | BIBBY1984 y UCAR2012: sin diferencias en el hioides entre respiradores orales y nasales. SOYDAN2014: mover la mandíbula cambia el ángulo, pero no el descolgamiento de los tejidos. CHAMBIROCHA2018: sin diferencias en la postura de la cabeza. |
 | Espacios negros a los lados de la sonrisa (corredores bucales) | MOORE2005 y MARTIN2007: los corredores grandes restan atractivo. HARARI2010: arcadas más estrechas en respiradores orales. | MEYER2014: diferencias de anchura de arcada no siempre se traducen en corredores distintos. |
 | Labio asimétrico o que no cierra | INADA2022: el sellado labial incompetente se agrupa con las enfermedades de la nariz y con problemas para tragar y masticar. AOYAMA2018: la asimetría del labio acompaña a la del maxilar y la mandíbula, y mejora al corregirlas. | KANDASAMY2025: perspectiva crítica sobre intervenir pronto en la respiración oral. |
 | Cara alargada y mentón retraído | HARARI2010, UCAR2012, DING2025 y ZHANG2024: respiración oral asociada a rotación de la mandíbula hacia atrás y mayor altura facial. Para mentón y clase II, ver también el índice de fichas. | KANDASAMY2025. |
@@ -5582,6 +5582,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 
 ---
 
+<!-- archivo: fuentes/articulos/1977-solow-estiramiento-tejidos-blandos-hipotesis.md -->
+# Estudio: Soft-tissue stretching: a possible control factor in craniofacial morphogenesis
+
+- **ID:** SOLOW1977
+- **Autores, año y revista:** Solow B; Kreiborg S. Scand J Dent Res 1977;85(6):505-507.
+- **DOI / PMID / URL:** DOI `10.1111/j.1600-0722.1977.tb00587.x`; PMID `271349`; https://pubmed.ncbi.nlm.nih.gov/271349/
+- **Tipo de estudio:** Artículo de hipótesis.
+- **Población y tamaño muestral:** No aplica.
+- **Definición diagnóstica y técnicas:** Propuesta teórica; PubMed no ofrece resumen.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Relación entre postura de la cabeza, tejidos blandos y morfología craneofacial.
+- **Resultados NUMÉRICOS verificados:** PENDIENTE DE VERIFICAR: PubMed no tiene resumen. Según SOLOW1984, es la hipótesis que explica a la vez la relación entre postura craneocervical, obstrucción de la vía aérea y morfología craneofacial: la extensión de la cabeza estiraría los tejidos blandos de la cara y el cuello, y esa tensión influiría en el crecimiento.
+- **Límites metodológicos / confusores (solo los relevantes):** Hipótesis; sin datos propios en PubMed.
+- **Aportación del estudio:** Origen de la hipótesis del «estiramiento de tejidos blandos».
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Solo título y referencia en PubMed (sin resumen), revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1111/j.1600-0722.1977.tb00587.x).
+
+---
+
 <!-- archivo: fuentes/articulos/1978-proffit-equilibrio.md -->
 # Proffit (1978) — Equilibrium theory revisited
 
@@ -5693,6 +5716,29 @@ Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/0002-9416(84)90
 
 ---
 
+<!-- archivo: fuentes/articulos/1984-solow-via-aerea-postura-cabeza-morfologia.md -->
+# Estudio: Airway adequacy, head posture, and craniofacial morphology
+
+- **ID:** SOLOW1984
+- **Autores, año y revista:** Solow B; Siersbaek-Nielsen S; Greve E. Am J Orthod 1984;86(3):214-223.
+- **DOI / PMID / URL:** DOI `10.1016/0002-9416(84)90373-7`; PMID `6591801`; https://pubmed.ncbi.nlm.nih.gov/6591801/
+- **Tipo de estudio:** Estudio transversal correlacional.
+- **Población y tamaño muestral:** 24 niños de 7 a 9 años sin patología ni antecedentes de obstrucción respiratoria.
+- **Definición diagnóstica y técnicas:** Telerradiografías en posición natural de la cabeza y rinomanometría; correlaciones entre 27 variables morfológicas, 8 posturales y 2 de vía aérea.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Ángulo craneocervical, tamaño y posición de la mandíbula, resistencia nasal y espacio nasofaríngeo.
+- **Resultados NUMÉRICOS verificados:** Un ángulo craneocervical grande se asoció de media con mandíbula pequeña, retrognatia mandibular y mayor inclinación mandibular. La vía nasofaríngea obstruida (distancia pm-ad2 pequeña y resistencia nasal alta) se asoció con ángulo craneocervical grande, mandíbula pequeña, retrognatia, mayor inclinación mandibular y retroinclinación de los incisivos superiores.
+- **Límites metodológicos / confusores (solo los relevantes):** Muestra pequeña y correlacional.
+- **Aportación del estudio:** Une en los mismos niños cuello extendido, mandíbula retrasada y vía aérea estrecha.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/0002-9416(84)90373-7).
+
+---
+
 <!-- archivo: fuentes/articulos/1985-kier-smith-hidrostatos.md -->
 # Kier & Smith (1985) — Tongues, tentacles and trunks
 
@@ -5707,6 +5753,29 @@ Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/0002-9416(84)90
 ## Figuras
 
 Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver el artículo](https://doi.org/10.1111/j.1096-3642.1985.tb01178.x).
+
+---
+
+<!-- archivo: fuentes/articulos/1994-hayes-avance-mandibular-angulo-cervicomental.md -->
+# Estudio: The quantification of soft tissue cervicomental changes after mandibular advancement surgery
+
+- **ID:** HAYES1994
+- **Autores, año y revista:** Hayes RJ; Sarver DM; Jacobson A. Am J Orthod Dentofacial Orthop 1994;105(4):383-391.
+- **DOI / PMID / URL:** DOI `10.1016/s0889-5406(94)70133-4`; PMID `8154464`; https://pubmed.ncbi.nlm.nih.gov/8154464/
+- **Tipo de estudio:** Estudio clínico antes-después.
+- **Población y tamaño muestral:** PENDIENTE DE VERIFICAR: el resumen no da el tamaño muestral.
+- **Definición diagnóstica y técnicas:** Medidas lineales y angulares de tejidos blandos y del hioides tras avance mandibular quirúrgico.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Ángulo cervicomental, ángulos labio-mentón-garganta y posición del hioides.
+- **Resultados NUMÉRICOS verificados:** PENDIENTE DE VERIFICAR: el resumen no da cifras; presenta modelos de predicción de la respuesta de los tejidos blandos de la región cervicomental al avance mandibular.
+- **Límites metodológicos / confusores (solo los relevantes):** Sin cifras en el resumen.
+- **Aportación del estudio:** Estudio clásico que cuantifica cómo cambia el contorno mentón-cuello al adelantar la mandíbula.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/s0889-5406(94)70133-4).
 
 ---
 
@@ -6557,6 +6626,29 @@ Licencia: derechos del editor (no se copian imágenes). Leyendas leídas en el t
 
 ---
 
+<!-- archivo: fuentes/articulos/2011-okuro-respiracion-oral-cabeza-adelantada.md -->
+# Estudio: Mouth breathing and forward head posture: effects on respiratory biomechanics and exercise capacity in children
+
+- **ID:** OKURO2011
+- **Autores, año y revista:** Okuro RT; Morcillo AM; Ribeiro MA et al. J Bras Pneumol 2011;37(4):471-479.
+- **DOI / PMID / URL:** DOI `10.1590/s1806-37132011000400009`; PMID `21881737`; https://pubmed.ncbi.nlm.nih.gov/21881737/
+- **Tipo de estudio:** Estudio transversal controlado.
+- **Población y tamaño muestral:** 92 niños de 8 a 12 años: 30 respiradores orales y 62 nasales.
+- **Definición diagnóstica y técnicas:** Valoración postural, prueba de marcha de 6 minutos y presiones respiratorias máximas (PIM y PEM).
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Cabeza adelantada, fuerza respiratoria y capacidad de ejercicio.
+- **Resultados NUMÉRICOS verificados:** PIM, PEM y distancia recorrida en 6 minutos fueron menores en los respiradores orales. En los respiradores nasales, PIM y PEM fueron mayores con cabeza adelantada moderada que con postura normal (p = 0,003 y p = 0,004). Los autores interpretan la cabeza adelantada moderada como un mecanismo compensador de la función respiratoria.
+- **Límites metodológicos / confusores (solo los relevantes):** Transversal; la interpretación compensadora es de los autores.
+- **Aportación del estudio:** Relaciona respiración y cabeza adelantada en niños.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1590/s1806-37132011000400009).
+
+---
+
 <!-- archivo: fuentes/articulos/2011-quintessence-estetica-rostro.md -->
 # Estudio: Estética del rostro (Puesta al día)
 
@@ -7139,6 +7231,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.4041/kjod.2014.44.4.203).
+
+---
+
+<!-- archivo: fuentes/articulos/2014-soydan-cirugia-mandibular-contorno-submentoniano.md -->
+# Estudio: The influence of bilateral sagittal split ramus osteotomy on submental-cervical aesthetics
+
+- **ID:** SOYDAN2014
+- **Autores, año y revista:** Soydan SS; Uckan S; Ustdal A; Bayram B; Bayrak B. J Oral Rehabil 2014;41(11):816-821.
+- **DOI / PMID / URL:** DOI `10.1111/joor.12203`; PMID `24946129`; https://pubmed.ncbi.nlm.nih.gov/24946129/
+- **Tipo de estudio:** Estudio clínico antes-después.
+- **Población y tamaño muestral:** 67 pacientes: 27 de clase II con avance mandibular y 40 de clase III con retroceso mandibular.
+- **Definición diagnóstica y técnicas:** Telerradiografías antes y 6 meses después de la osteotomía sagital bilateral; método nuevo para medir el descolgamiento submentoniano.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Longitud submentoniana, ángulo entre plano submentoniano y plano facial, y descolgamiento.
+- **Resultados NUMÉRICOS verificados:** Con el avance mandibular el ángulo submentón-cara bajó de 98,8° a 95,9° (P < 0,05) y la longitud submentoniana no cambió. Con el retroceso el ángulo subió de 88,2° a 93,1° (P < 0,05) y la longitud disminuyó. El descolgamiento apenas cambió tras movimientos de unos 6 mm (0,34 mm más con el retroceso, no significativo).
+- **Límites metodológicos / confusores (solo los relevantes):** Seguimiento de 6 meses.
+- **Aportación del estudio:** Mover la mandíbula cambia el ángulo entre mentón y cuello, pero no corrige por sí solo el descolgamiento de los tejidos.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1111/joor.12203).
 
 ---
 
@@ -8347,6 +8462,29 @@ Figuras no revisadas: el texto completo no está en acceso abierto en PMC. [Ver 
 
 ---
 
+<!-- archivo: fuentes/articulos/2018-chambi-rocha-respiracion-oral-crecimiento-postura.md -->
+# Estudio: Breathing mode influence on craniofacial development and head posture
+
+- **ID:** CHAMBIROCHA2018
+- **Autores, año y revista:** Chambi-Rocha A; Cabrera-Domínguez ME; Domínguez-Reyes A. J Pediatr (Rio J) 2018;94(2):123-130.
+- **DOI / PMID / URL:** DOI `10.1016/j.jped.2017.05.007`; PMID `28818510`; https://pubmed.ncbi.nlm.nih.gov/28818510/
+- **Tipo de estudio:** Estudio transversal comparativo.
+- **Población y tamaño muestral:** 98 pacientes de 7 a 16 años con crecimiento facial normal, respiradores nasales y orales, en dos grupos de edad (7-9 y 10-16).
+- **Definición diagnóstica y técnicas:** Evaluación clínica y radiográfica; modo respiratorio por historia clínica y sensor de flujo aéreo.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Vía aérea, medidas faciales, hioides y postura de la cabeza.
+- **Resultados NUMÉRICOS verificados:** Niños respiradores orales: menor dimensión nasofaríngea (p = 0,030). Adolescentes respiradores orales: paladar más largo (p = 0,049), mayor altura facial anterior inferior (p = 0,015) e hioides más bajo respecto al plano mandibular (p = 0,017). Sin diferencias significativas en la postura de la cabeza.
+- **Límites metodológicos / confusores (solo los relevantes):** Transversal.
+- **Aportación del estudio:** Hioides más bajo en adolescentes que respiran por la boca, aun con crecimiento facial normal.
+- **Licencia y derechos:** Licencia CC BY-NC-ND según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.jped.2017.05.007).
+
+---
+
 <!-- archivo: fuentes/articulos/2018-foletti-deglucion-atipica-recaida-ortognatica.md -->
 # Estudio: Is Atypical Swallowing Associated With Relapse in Orthognathic Patients? A Retrospective Study of 256 Patients
 
@@ -9321,6 +9459,29 @@ No tiene figuras.
 
 ---
 
+<!-- archivo: fuentes/articulos/2021-abdulshakoor-angulo-cervicomental-jovenes-suelo-boca.md -->
+# Estudio: Cervicomental angle definition in the youthful patient (less than 40 years)
+
+- **ID:** ABDULSHAKOOR2021
+- **Autores, año y revista:** Abdulshakoor A; Labbe D. Ann Chir Plast Esthet 2021;66(1):69-75.
+- **DOI / PMID / URL:** DOI `10.1016/j.anplas.2020.08.003`; PMID `32893031`; https://pubmed.ncbi.nlm.nih.gov/32893031/
+- **Tipo de estudio:** Nota técnica.
+- **Población y tamaño muestral:** Pacientes menores de 40 años con ángulo cervicomental poco definido.
+- **Definición diagnóstica y técnicas:** Técnica quirúrgica del «corsé digástrico».
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Definición del ángulo cervicomental.
+- **Resultados NUMÉRICOS verificados:** Los autores describen que en algunos jóvenes la mentoplastia, la prótesis de mentón o la liposucción no bastan, y atribuyen la falta congénita de definición del ángulo a una mala posición anatómica del suelo de la boca, que su técnica corrige.
+- **Límites metodológicos / confusores (solo los relevantes):** Nota técnica sin datos cuantitativos.
+- **Aportación del estudio:** Señala el suelo de la boca como parte de la falta de definición del cuello en personas jóvenes.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1016/j.anplas.2020.08.003).
+
+---
+
 <!-- archivo: fuentes/articulos/2021-bargiel-miofrenuloplastia.md -->
 # Estudio: Miofrenuloplasty for Full Functional Tongue Release in Ankyloglossia in Adults and Adolescents-Preliminary Report and Step-by-Step Technique Showcase
 
@@ -10096,6 +10257,29 @@ La figura 2 son fotos de recién nacidos: solo enlace.
 ## Figuras
 
 Figuras no revisadas. [Ver el artículo](https://doi.org/10.1002/ppul.25420).
+
+---
+
+<!-- archivo: fuentes/articulos/2022-gonzalez-cirugia-avance-apnea-estetica.md -->
+# Estudio: Clinical, esthetic, and quality of life outcomes after telegnathic surgery in Caucasian OSAS patients
+
+- **ID:** GONZALEZ2022
+- **Autores, año y revista:** González MB; Casellas JB; Fernández Mondragón MP et al. Cranio 2022;40(5):425-432.
+- **DOI / PMID / URL:** DOI `10.1080/08869634.2020.1767474`; PMID `32448099`; https://pubmed.ncbi.nlm.nih.gov/32448099/
+- **Tipo de estudio:** Serie de casos antes-después.
+- **Población y tamaño muestral:** 25 pacientes con apnea obstructiva del sueño tratados con cirugía de avance maxilomandibular.
+- **Definición diagnóstica y técnicas:** IAH, análisis cefalométrico de Legan y Burstone y de vía aérea; percepción estética y de juventud; cuestionario SF-36.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Estética facial y del cuello, IAH y calidad de vida.
+- **Resultados NUMÉRICOS verificados:** Mejoraron la convexidad facial, el ángulo nasolabial, el ángulo cara inferior-garganta, la protrusión del labio superior y la relación altura-profundidad vertical. El 88 % percibió un cambio estético en su perfil y el 52 % un perfil más joven. SF-36 de 48,86 a 71,74 e IAH de 41,32 a 7,80.
+- **Límites metodológicos / confusores (solo los relevantes):** Sin grupo control.
+- **Aportación del estudio:** Adelantar los maxilares mejora a la vez la apnea y el contorno de la cara y el cuello.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1080/08869634.2020.1767474).
 
 ---
 
@@ -11767,6 +11951,29 @@ Figuras no extraídas: la versión de PMC no se puede leer por la API. [Ver el a
 
 ---
 
+<!-- archivo: fuentes/articulos/2025-atef-mentoplastia-avance-papada-ensayo.md -->
+# Estudio: Aesthetic Outcome of Isolated Advancement Genioplasty With and Without Submental Liposuction in the Treatment of Skeletal Chin Deficiency in Double Chin Patients (A Randomized Controlled Clinical Trial)
+
+- **ID:** ATEF2025
+- **Autores, año y revista:** Atef MM; Sholkamy H; Khashaba MM; Behairy G; Ellabban MA. J Craniofac Surg 2025;36(2):e218-e222.
+- **DOI / PMID / URL:** DOI `10.1097/scs.0000000000010966`; PMID `39656443`; https://pubmed.ncbi.nlm.nih.gov/39656443/
+- **Tipo de estudio:** Ensayo clínico aleatorizado.
+- **Población y tamaño muestral:** 26 pacientes con mentón deficiente y papada («double chin»); 88,9 % mujeres; edad media 25,5 ± 3,5 años.
+- **Definición diagnóstica y técnicas:** Mentoplastia de avance sola frente a mentoplastia más liposucción submentoniana; TC antes y después y planificación virtual; satisfacción con FACE-Q.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Recidiva de tejidos blandos y satisfacción.
+- **Resultados NUMÉRICOS verificados:** Sin diferencias significativas en la recidiva de tejidos blandos entre grupos. En todos los pacientes aumentaron significativamente las puntuaciones de satisfacción con el mentón, bienestar psicológico y bienestar social.
+- **Límites metodológicos / confusores (solo los relevantes):** Muestra pequeña.
+- **Aportación del estudio:** Trata la papada de personas jóvenes como un problema de mentón óseo deficiente, no solo de grasa.
+- **Licencia y derechos:** Sin licencia abierta registrada en Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.1097/scs.0000000000010966).
+
+---
+
 <!-- archivo: fuentes/articulos/2025-beckmann-trmr-kotlow-atm.md -->
 # Estudio: Anatomical versus functional classification of ankyloglossia and their association with temporomandibular joint disorders in adults: a cross sectional study
 
@@ -11988,6 +12195,29 @@ Figuras no revisadas. [Ver el artículo](https://doi.org/10.3389/falgy.2025.1650
 Licencia: derechos del editor (no se copian imágenes). Leyendas leídas en el texto completo; puede haber más figuras que las listadas.
 
 - **Figura 1.** Diagrama de inclusión y aleatorización. [Ver en el artículo](https://doi.org/10.1016/j.joms.2025.04.006), figura 1.
+
+---
+
+<!-- archivo: fuentes/articulos/2025-dipalma-postura-cervical-clase-ii-revision.md -->
+# Estudio: Head and Cervical Posture in Sagittal Skeletal Malocclusions: Insights from a Systematic Review
+
+- **ID:** DIPALMA2025
+- **Autores, año y revista:** Dipalma G; Inchingolo AD; Pezzolla C et al. J Clin Med 2025;14(8):2626.
+- **DOI / PMID / URL:** DOI `10.3390/jcm14082626`; PMID `40283455`; https://pmc.ncbi.nlm.nih.gov/articles/PMC12028071/
+- **Tipo de estudio:** Revisión sistemática.
+- **Población y tamaño muestral:** 12 estudios publicados entre enero de 2015 y enero de 2025.
+- **Definición diagnóstica y técnicas:** Búsqueda en PubMed, Scopus y Web of Science con criterios PICOS.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: el estudio no diagnostica anquiloglosia.
+- **Variables de resultado:** Postura craneocervical y curvatura cervical según la clase esquelética.
+- **Resultados NUMÉRICOS verificados:** La clase II se asoció con mayor curvatura cervical y cabeza adelantada; la clase III, con columna cervical más recta y cabeza más atrasada. Heterogeneidad alta en muestras, medidas y criterios.
+- **Límites metodológicos / confusores (solo los relevantes):** Heterogeneidad alta; los autores piden estudios longitudinales para establecer causalidad.
+- **Aportación del estudio:** Mandíbula retrasada (clase II) y cabeza adelantada aparecen juntas.
+- **Licencia y derechos:** Licencia CC BY según Europe PMC. Aquí solo metadatos y resumen propio.
+- **Estado de lectura:** Resumen PubMed revisado el 02/12/2026.
+
+## Figuras
+
+Figuras no revisadas. [Ver el artículo](https://doi.org/10.3390/jcm14082626).
 
 ---
 
