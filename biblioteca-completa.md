@@ -2,7 +2,7 @@
 
 ---
 
-Generado el 02/12/2026 desde https://github.com/mprietob/evidencia-orofacial . Un solo archivo para subir a ChatGPT, Claude, Gemini o NotebookLM.
+Generado el 16/12/2026 desde https://github.com/mprietob/evidencia-orofacial . Un solo archivo para subir a ChatGPT, Claude, Gemini o NotebookLM.
 
 ---
 
@@ -980,6 +980,56 @@ La fascia del suelo de boca está conectada anatómicamente con la superficie in
 ---
 
 # Opinión de expertos (no son estudios)
+
+---
+
+<!-- archivo: expertos/soroush-zaghi/README.md -->
+# Soroush Zaghi: sus ideas públicas, con su vídeo
+
+Soroush Zaghi es otorrinolaringólogo y cirujano de sueño y vía aérea, fundador de The Breathe Institute (Los Ángeles). Es coautor de las escalas de movilidad lingual TRMR que usa esta biblioteca (Yoon 2017, Zaghi 2021).
+
+**Qué es esta carpeta.** Una reconstrucción de lo que Zaghi dice en público, sobre todo en sus vídeos de YouTube. Cada afirmación lleva el vídeo del que sale, con enlace. **No es Zaghi hablando, no habla en su nombre y no es una guía clínica.** Lo que dice un experto en un vídeo es opinión de experto: no equivale a un estudio (ver AGENTS.md, regla 2).
+
+## De dónde sale
+
+1. Se cargaron 100 fuentes públicas de The Breathe Institute (99 vídeos y su web) en un cuaderno de NotebookLM, en agosto y septiembre de 2026.
+2. Se le hicieron preguntas por temas y se pasó cada respuesta a una base de afirmaciones, una por línea, con su tipo, su vídeo, su año y su PMID si cita un estudio.
+3. Cada estudio citado se buscó en PubMed. Resultado en estudios-citados.md. Los casos en que lo que dice Zaghi no cuadra con el artículo están en discrepancias.md.
+4. Para esta versión pública se quitaron: testimonios y casos de pacientes (también los de su propia familia), vídeos de rutinas personales del equipo y tutoriales de gestión. De las 623 afirmaciones de la extracción quedan 563. Las que hablan de fármacos o anestesia se mantienen, pero sin dosis: la extracción no las recoge. No hay transcripciones: solo resúmenes propios y citas cortas, porque los vídeos tienen la licencia estándar de YouTube y no permiten copiarlos.
+
+## Cómo leer cada entrada
+
+- **Tipo:** `Estudio citado` (Zaghi cita un trabajo), `Experiencia clínica` (lo que hace o ve en consulta) u `Opinión`.
+- **Estado:** `verificado en PubMed` (el estudio existe y la cifra cuadra con el resumen), `sin verificar (dicho en vídeo)` o `discrepante`. Casi todo está sin verificar: es lo que dice en vídeo.
+- **Vídeo:** título y enlace. Cuando la extracción no guardó el vídeo, pone `PENDIENTE DE VERIFICAR`.
+- **Minuto:** en 15 entradas se localizó en los subtítulos automáticos de YouTube, buscando la cita literal (puede variar unos segundos). En el resto pone `PENDIENTE DE VERIFICAR`. Para encontrarlo: abrir el vídeo, pulsar «Mostrar transcripción» y buscar una palabra clave en inglés.
+- **Cita corta:** cuando la hay, sale de la transcripción automática y puede tener errores de reconocimiento (por ejemplo «Lchnowski» por Lichnowska).
+- Lo que dicen otras personas que aparecen en los vídeos (Coppelson, Sandraluz Gonzalez, Katie Romero) se atribuye a ellas, no a Zaghi.
+
+## Archivos
+
+- respuestas-a-criticas.md: qué dice Zaghi ante las críticas más habituales, al lado de lo que dice la evidencia de esta biblioteca. **Empieza por aquí.**
+- Por temas: anquiloglosia, frenuloplastia, posoperatorio, terapia miofuncional, reglas de decisión, lo que rechaza, contradicciones y cambios de postura, investigación y ética, marcos de razonamiento, fascia, desarrollo maxilofacial, sueño y apnea, nariz y amígdalas, hipermovilidad, ambiente y alergias, estilo de vida, dieta y rutinas, ideas que aparecen una sola vez, otros temas.
+- zaghi.jsonl: las mismas afirmaciones en formato de datos, una por línea, para que una IA las lea.
+- estudios-citados.md, discrepancias.md y referencias-de-zaghi.md (bibliografía de 14 artículos suyos de acceso abierto).
+- fuentes-videos.md: los vídeos citados, con su enlace.
+
+## Cómo razona Zaghi (síntesis propia)
+
+1. **Forma y función se condicionan.** Busca la causa (anatomía, tono, espacio, hábitos, ambiente) antes de operar. Cortar el frenillo es solo un paso.
+2. **Lengua arriba, labios sellados, respiración nasal** es el objetivo funcional. Sostiene que una lengua restringida puede ir con paladar estrecho, nariz obstruida y peor vía aérea. Es su modelo; la causalidad no está demostrada (ver O-002).
+3. **Atadura, tono y espacio**, y desde 2024 la hipermovilidad como cuarta variable. Antes de liberar comprueba que haya sitio para la lengua.
+4. **Mide, no solo mira.** Valora el frenillo en cinco dimensiones: longitud de lengua libre, movilidad de la punta (TRMR-TIP), succión palatina (TRMR-LPS), compensaciones y tensión al tacto. En consulta hoy prioriza la maniobra de sujetar el suelo de la boca y reserva el TRMR sobre todo para investigación (contradicciones, zag-0569 y zag-0623).
+5. **Cirugía mínima y rehabilitación.** Terapia miofuncional antes y después. Técnica que conserva la fascia y cierre con sutura.
+6. **Epistemología.** Repite que la ausencia de evidencia no es evidencia de ausencia y señala sesgos de medición, de publicación y de confirmación. Sus resultados son a menudo serie propia sin publicar.
+7. **Equipo.** Trabaja con terapeutas miofuncionales, ortodoncistas, cirujanos maxilofaciales, otorrinos, fisioterapeutas y especialistas en sueño, y deriva según la causa principal.
+
+## Límites
+
+- Casi todas las afirmaciones están sin verificar: son lo que Zaghi dice en vídeo.
+- La transcripción automática y NotebookLM introducen errores. De 16 discrepancias revisadas, 1 era un exceso de Zaghi y 10 eran errores de NotebookLM o de la transcripción (discrepancias.md).
+- Hay temas con poca cobertura. Si algo no está aquí, no se le puede atribuir una postura a Zaghi.
+- Zaghi tiene interés profesional en la frenuloplastia, la formación de clínicos y los instrumentos que diseña. Es coautor de varios estudios que cita. Conviene tenerlo en cuenta al leerle, igual que con cualquier experto.
 
 ---
 
@@ -4019,56 +4069,6 @@ Zaghi ahora usa menos puntos de sutura y pegamento PeriAcryl entre ellos para re
 - Vídeo: [Updates from Dr. Soroush Zaghi - The Breathe Institute at ALSC Symposium 2024](https://www.youtube.com/watch?v=iGQlzOtT4C0), minuto 1:21:26 (localizado en los subtítulos automáticos).
 - Año de la charla: 2024.
 - Cita corta (transcripción automática, puede tener errores): «Fewer sutures than before and between the sutures I'm using periacryl glue... the sutures introduce inflammation... a couple of sutures in periacryl glue we get great healing... the periacryl glue is like really helpful especially if you get into bleeding»
-
----
-
-<!-- archivo: expertos/soroush-zaghi/README.md -->
-# Soroush Zaghi: sus ideas públicas, con su vídeo
-
-Soroush Zaghi es otorrinolaringólogo y cirujano de sueño y vía aérea, fundador de The Breathe Institute (Los Ángeles). Es coautor de las escalas de movilidad lingual TRMR que usa esta biblioteca (Yoon 2017, Zaghi 2021).
-
-**Qué es esta carpeta.** Una reconstrucción de lo que Zaghi dice en público, sobre todo en sus vídeos de YouTube. Cada afirmación lleva el vídeo del que sale, con enlace. **No es Zaghi hablando, no habla en su nombre y no es una guía clínica.** Lo que dice un experto en un vídeo es opinión de experto: no equivale a un estudio (ver AGENTS.md, regla 2).
-
-## De dónde sale
-
-1. Se cargaron 100 fuentes públicas de The Breathe Institute (99 vídeos y su web) en un cuaderno de NotebookLM, en agosto y septiembre de 2026.
-2. Se le hicieron preguntas por temas y se pasó cada respuesta a una base de afirmaciones, una por línea, con su tipo, su vídeo, su año y su PMID si cita un estudio.
-3. Cada estudio citado se buscó en PubMed. Resultado en estudios-citados.md. Los casos en que lo que dice Zaghi no cuadra con el artículo están en discrepancias.md.
-4. Para esta versión pública se quitaron: testimonios y casos de pacientes (también los de su propia familia), vídeos de rutinas personales del equipo y tutoriales de gestión. De las 623 afirmaciones de la extracción quedan 563. Las que hablan de fármacos o anestesia se mantienen, pero sin dosis: la extracción no las recoge. No hay transcripciones: solo resúmenes propios y citas cortas, porque los vídeos tienen la licencia estándar de YouTube y no permiten copiarlos.
-
-## Cómo leer cada entrada
-
-- **Tipo:** `Estudio citado` (Zaghi cita un trabajo), `Experiencia clínica` (lo que hace o ve en consulta) u `Opinión`.
-- **Estado:** `verificado en PubMed` (el estudio existe y la cifra cuadra con el resumen), `sin verificar (dicho en vídeo)` o `discrepante`. Casi todo está sin verificar: es lo que dice en vídeo.
-- **Vídeo:** título y enlace. Cuando la extracción no guardó el vídeo, pone `PENDIENTE DE VERIFICAR`.
-- **Minuto:** en 15 entradas se localizó en los subtítulos automáticos de YouTube, buscando la cita literal (puede variar unos segundos). En el resto pone `PENDIENTE DE VERIFICAR`. Para encontrarlo: abrir el vídeo, pulsar «Mostrar transcripción» y buscar una palabra clave en inglés.
-- **Cita corta:** cuando la hay, sale de la transcripción automática y puede tener errores de reconocimiento (por ejemplo «Lchnowski» por Lichnowska).
-- Lo que dicen otras personas que aparecen en los vídeos (Coppelson, Sandraluz Gonzalez, Katie Romero) se atribuye a ellas, no a Zaghi.
-
-## Archivos
-
-- respuestas-a-criticas.md: qué dice Zaghi ante las críticas más habituales, al lado de lo que dice la evidencia de esta biblioteca. **Empieza por aquí.**
-- Por temas: anquiloglosia, frenuloplastia, posoperatorio, terapia miofuncional, reglas de decisión, lo que rechaza, contradicciones y cambios de postura, investigación y ética, marcos de razonamiento, fascia, desarrollo maxilofacial, sueño y apnea, nariz y amígdalas, hipermovilidad, ambiente y alergias, estilo de vida, dieta y rutinas, ideas que aparecen una sola vez, otros temas.
-- zaghi.jsonl: las mismas afirmaciones en formato de datos, una por línea, para que una IA las lea.
-- estudios-citados.md, discrepancias.md y referencias-de-zaghi.md (bibliografía de 14 artículos suyos de acceso abierto).
-- fuentes-videos.md: los vídeos citados, con su enlace.
-
-## Cómo razona Zaghi (síntesis propia)
-
-1. **Forma y función se condicionan.** Busca la causa (anatomía, tono, espacio, hábitos, ambiente) antes de operar. Cortar el frenillo es solo un paso.
-2. **Lengua arriba, labios sellados, respiración nasal** es el objetivo funcional. Sostiene que una lengua restringida puede ir con paladar estrecho, nariz obstruida y peor vía aérea. Es su modelo; la causalidad no está demostrada (ver O-002).
-3. **Atadura, tono y espacio**, y desde 2024 la hipermovilidad como cuarta variable. Antes de liberar comprueba que haya sitio para la lengua.
-4. **Mide, no solo mira.** Valora el frenillo en cinco dimensiones: longitud de lengua libre, movilidad de la punta (TRMR-TIP), succión palatina (TRMR-LPS), compensaciones y tensión al tacto. En consulta hoy prioriza la maniobra de sujetar el suelo de la boca y reserva el TRMR sobre todo para investigación (contradicciones, zag-0569 y zag-0623).
-5. **Cirugía mínima y rehabilitación.** Terapia miofuncional antes y después. Técnica que conserva la fascia y cierre con sutura.
-6. **Epistemología.** Repite que la ausencia de evidencia no es evidencia de ausencia y señala sesgos de medición, de publicación y de confirmación. Sus resultados son a menudo serie propia sin publicar.
-7. **Equipo.** Trabaja con terapeutas miofuncionales, ortodoncistas, cirujanos maxilofaciales, otorrinos, fisioterapeutas y especialistas en sueño, y deriva según la causa principal.
-
-## Límites
-
-- Casi todas las afirmaciones están sin verificar: son lo que Zaghi dice en vídeo.
-- La transcripción automática y NotebookLM introducen errores. De 16 discrepancias revisadas, 1 era un exceso de Zaghi y 10 eran errores de NotebookLM o de la transcripción (discrepancias.md).
-- Hay temas con poca cobertura. Si algo no está aquí, no se le puede atribuir una postura a Zaghi.
-- Zaghi tiene interés profesional en la frenuloplastia, la formación de clínicos y los instrumentos que diseña. Es coautor de varios estudios que cita. Conviene tenerlo en cuenta al leerle, igual que con cualquier experto.
 
 ---
 
@@ -9291,6 +9291,30 @@ Las figuras 1, 2 y 11 a 13 son fotos de piezas de cadáver: solo enlace.
 **Límites que importa reconocer:** examen **cualitativo**; los autores evitaron cuantificar proporciones de fibras por variación y error de muestreo; no usaron inmunohistoquímica para cuantificación de tipos de colágeno. Pequeña muestra adulta (>50 años) no permite inferir cronología del crecimiento ni tensiones in vivo. No mide fuerzas sobre la mandíbula ni respuesta mecánica a cirugía.
 
 **Estado de lectura:** métodos, resultados, discusión y límites contrastados en la versión abierta (PMC/Wiley), 03/11/2026. Licencia CC BY; no se ha copiado contenido de la fuente.
+
+---
+
+<!-- archivo: fuentes/articulos/2020-mills-rm-dinamica-lactancia.md -->
+# Estudio: Imaging the breastfeeding swallow: Pilot study utilizing real-time MRI
+
+- **ID:** MILLS2020B
+- **Autores, año y revista:** Mills N; Lydon AM; Davies-Payne D; Keesing M; Geddes DT; Mirjalili SA. *Laryngoscope Investigative Otolaryngology*. 2020;5(3):572–579.
+- **DOI / PMID / URL:** DOI `10.1002/lio2.397`; PMID `32596502`; [texto completo en PMC (PMC7314469)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7314469/).
+- **Tipo de estudio:** Piloto observacional prospectivo de viabilidad de la resonancia magnética dinámica; nivel 4 según autores.
+- **Población y tamaño muestral:** 12 díadas madre-lactante; edad media 11 semanas (2–20); sin comorbilidad ni dificultades relevantes de lactancia o vía aérea.
+- **Definición diagnóstica y técnicas:** RM a 3 T (7 díadas) o 1,5 T (5), durante lactancia en decúbito lateral.
+- **Criterio diagnóstico de anquiloglosia:** NO APLICA: los métodos no registran una clasificación anatómica ni funcional del frenillo o grupos según anquiloglosia.
+- **Variables de resultado:** Viabilidad de imagen; movimientos linguales, mandibulares, velofaríngeos y respiratorios; sellado oral y tránsito de leche.
+- **Resultados NUMÉRICOS verificados:** Imágenes estáticas en 11/12; dinámicas en 9/12. Labio superior neutro en 8, evertido en 2 e indeterminado en 1 de los 11 lactantes con imágenes. La mayoría de secuencias duraron menos de un minuto (máximo 3 minutos).
+- **Otros resultados relevantes:** Con agarre mantenido, el dorso lingual acercaba el pezón al paladar duro y los bordes linguales sellaban lateralmente el espacio; al perder el vacío aparecía aire. La lengua y la mandíbula se movían sincrónicamente durante la succión. El paladar blando permanecía próximo a la base lingual; durante la deglución ascendía, cerrando la nasofaringe, seguido de contracción faríngea.
+- **Límites metodológicos / confusores:** Movimiento y baja resolución entre tejidos impidieron mediciones cinemáticas cuantitativas fiables; no se midió presión intraoral ni se compararon lactantes con restricción funcional. La observación sagital aislada tiene baja sensibilidad esperable para aspiración. Geddes declara salario financiado por una subvención no restringida de Medela AG.
+- **Aportación del estudio:** Visualización in vivo de la coordinación succión-deglución-respiración. En discusión, los autores plantean como hipótesis que la contracción del palatogloso contribuye al sellado posterior y que la geometría palatina y el volumen del pezón influyen en la elevación lingual necesaria; no se midió activación muscular.
+- **Licencia y derechos:** CC BY-NC-ND 4.0; síntesis original en español, no se incorporan imágenes, PDF ni vídeo.
+- **Estado de lectura:** Texto completo en PMC (métodos, resultados, tablas, discusión, conclusión y leyendas), resumen PubMed y licencia revisados el 16/12/2026.
+
+## Figuras
+
+En el [artículo original en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7314469/): figuras 1 (protección auditiva), 2 (planos de RM), 3 (agarre y anatomía en RM), 4 (tejido mamario y permeabilidad nasal), 5 (distinción paladar-pezón-lengua) y 6 (sellado conservado frente a pérdida de vacío). Descripciones basadas en las leyendas, no en inspección independiente de las imágenes. El vídeo suplementario S1 está enlazado en el apartado «Supporting information» del original; no reproducido ni revisado.
 
 ---
 
